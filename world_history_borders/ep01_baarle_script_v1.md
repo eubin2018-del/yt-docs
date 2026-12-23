@@ -1,6 +1,8 @@
-# 1편 바를러 — 제목 후보와 대본 초안 v1 (2026-12-23)
+# 1편 바를러 — 대본 초안 v1 (2026-12-23)
 
-> 상태: **초안** · 제목은 미확정 · 작성: 클로드 · AI 사용 여부: 예 (대본·이미지·음성)
+> **제목 확정 (무디 님, 2026-12-23)**: `한 집에서` / `두 나라에 세금 내는 마을`
+>
+> 상태: **대본 초안, 무디 님 검토 전** · 작성: 클로드 · AI 사용 여부: 예 (대본·이미지·음성)
 >
 > 방향(무디 님, 2026-12-23): 이미 터진 영상이 짧게 언급하고 지나간 내용을 **구체적으로 설명하는 2차 영상**
 >
@@ -31,7 +33,7 @@
 
 | 순위 | 썸네일 1줄 / 2줄 | 공백 제외 | 근거와 약점 |
 |---|---|---:|---|
-| **1 (추천)** | `한 집에서` / `두 나라에 세금 내는 마을` | 14자 | 댓글에서 가장 많이 나온 의문. 10번(금융·세금 관심층)에도 맞음. 비슷한 제목의 [해설 영상 1편](https://www.youtube.com/watch?v=BWsQAVUwBuo)(36회)이 있음 |
+| **1 (확정)** | `한 집에서` / `두 나라에 세금 내는 마을` | 14자 | 댓글에서 가장 많이 나온 의문. 10번(금융·세금 관심층)에도 맞음. 비슷한 제목의 [해설 영상 1편](https://www.youtube.com/watch?v=BWsQAVUwBuo)(36회)이 있음 |
 | 2 | `이사 한 번 안 했는데` / `나라가 바뀐 집` | 14자 | 1995년 실화. 유튜브 검색에서 같은 제목을 찾지 못함. 바를러를 본 사람이 이어 볼 이유는 1안보다 약함 |
 | 3 | `집 안으로 국경이` / `지나가는 마을` | 13자 | 합의된 대체 제목. 같은 뜻의 쇼츠가 많아 구별이 안 됨 |
 
@@ -139,11 +141,11 @@
 
 ### 장면 09 — 세금을 따라간 문
 
-실제로 그렇게 한 사람이 있었다고, 이 지역 잡지가 전합니다. 현관문을 네덜란드 쪽에서 벨기에 쪽으로 옮긴 집이 있었습니다. 세금 때문이었던 것으로 보입니다.
+실제로 그런 생각을 하는 주민들이 있습니다. 2026년 6월, 네덜란드 신문이 이 마을을 다룬 기사를 냈습니다. 현관문을 벨기에 쪽으로 옮기면 의료비와 자동차세, 집세가 싸진다는 내용이었습니다.
 
-그런데 허가를 받지 않은 공사였습니다. 결국 들통이 났고, 이 사람은 양쪽 나라 모두에서 처분을 받았습니다. 네덜란드에서 한 장, 벨기에에서 한 장입니다. 문은 원래 자리로 돌아갔습니다.
+그렇다고 마음대로 옮길 수 있는 것은 아닙니다. 건축 허가를 받아야 하고, 그럴 만한 이유도 있어야 합니다. 제도를 악용하지 못하도록 지방 정부가 신청을 따져 보고 허락합니다.
 
-지금은 현관문을 옮기려면 건축 허가를 받아야 합니다. 1995년의 문은 두 마을이 함께 도운 일이었고, 이 문은 몰래 한 일이었습니다. 같은 문이라도 결말은 달랐습니다.
+여든네 살 주민의 문은 나라를 지키려고 옮긴 문이었습니다. 지금 주민들이 떠올리는 문은 생활비를 줄이려는 문입니다. 30년이 지났지만, 이 마을에서 현관문은 여전히 그냥 문이 아닙니다.
 
 여기서 처음 질문으로 돌아가 보겠습니다. 문이 국경 위에 있거나 집이 두 나라에 걸쳐 있으면, 세금은 어디에 낼까요.
 
@@ -157,6 +159,8 @@
 
 이 집의 주민은 부당하다며 소송을 냅니다. 2019년 9월, 네덜란드 법원은 바를러나사우의 손을 들어 주었습니다. 이유는 물이 흘러가는 길에 있었습니다. 하수관이 벨기에 쪽에 연결되어 있어도, 그 물은 결국 네덜란드 하수도를 거쳐 나간다는 것입니다. 벨기에가 요금을 걷는다는 사실도 네덜란드의 요금을 막지 못했습니다.
 
+회사라면 더 복잡합니다. 등록된 주소가 어디인지뿐 아니라, 실제로 어디에서 운영하는지도 따집니다. 국경 너머에 있는 창고 하나 때문에 이익의 일부를 그 나라에서 과세할 수도 있습니다.
+
 문은 한 나라에 있어도, 물은 두 나라를 지나갑니다. 그래서 현관문 원칙은 주소를 정해 주지만, 모든 고지서를 정해 주지는 않습니다.
 
 ### 장면 11 — 경찰, 소방차, 그리고 아이
@@ -165,11 +169,11 @@
 
 1970년대에 이 마을에는 국경 위에 걸친 은행이 있었습니다. 건물은 주로 네덜란드에 있었지만, 금고는 벨기에 땅에 있었습니다. 한 나라의 공무원만으로는 수색이 어려웠습니다. 결국 두 나라가 함께 들어가고 나서야 제대로 조사할 수 있었습니다.
 
-경찰은 지금도 협력으로 풉니다. 벨기에 쪽 경찰서에서는 두 나라 경찰관이 나란히 일합니다. 2018년에는 순찰차 한 대에 네덜란드 경찰관과 벨기에 경찰관이 함께 타는 시범 운영도 했습니다. 한 사람에게 권한이 없는 곳에서는 다른 사람이 나서는 방식입니다.
+경찰은 지금도 협력으로 풉니다. 벨기에 쪽 경찰서는 건물 안으로 국경이 지나갑니다. 두 나라 경찰관이 그 안에서 나란히 일하고, 조사는 자기 권한이 있는 나라 쪽에서 합니다. 2018년에는 순찰차 한 대에 네덜란드 경찰관과 벨기에 경찰관이 함께 타는 시범 운영도 했습니다. 한 사람에게 권한이 없는 곳에서는 다른 사람이 나서는 방식입니다.
 
 소방서는 아예 하나로 합쳤습니다. 불은 국경을 가리지 않으니까요.
 
-그러면 국경선 위에서 태어난 아이는 두 나라 국적을 모두 갖게 될까요. 그렇지 않습니다. 네덜란드도 벨기에도 태어난 자리가 아니라 부모의 국적을 기준으로 삼는 것이 기본입니다. 침대가 국경 위에 있었다고 해서 국적이 두 개가 되지는 않습니다.
+그러면 국경선 위에서 태어난 아이는 두 나라 국적을 모두 갖게 될까요. 그렇지 않습니다. 네덜란드도 벨기에도, 그 땅에서 태어났다는 사실만으로 국적을 주지는 않습니다. 먼저 보는 것은 부모입니다. 침대가 국경 위에 있었다고 해서 국적이 두 개가 되지는 않습니다.
 
 이렇게 하나하나 맞춰 가며 사느니 차라리 선을 없애는 편이 쉽지 않았을까요.
 
@@ -177,7 +181,7 @@
 
 없애려는 시도는 있었습니다.
 
-1648년에는 바를러헤르토흐까지 네덜란드 쪽으로 넘어갈 뻔했습니다. 이때 신부 헤라르뒤스 판 헤르데험이 나섭니다. 자기 교회가 남쪽 땅에 속한다는 증거를 내밀어 막았습니다. 18세기 말에도 양쪽이 땅을 맞바꿔 조각을 없애기로 했지만 실패했습니다.
+1648년에는 바를러헤르토흐까지 네덜란드 쪽으로 넘어갈 뻔했습니다. 이때 신부 헤라르뒤스 판 헤르데험이 나섭니다. 자기 교회가 남쪽 땅에 속한다는 증거를 내밀어 막았습니다. 1785년에도 양쪽은 땅을 맞바꿔 경계를 정리하는 협상을 하기로 했지만, 조각은 없어지지 않았습니다.
 
 협상은 느렸고, 그사이 전쟁 같은 더 급한 일이 끼어들었습니다. 두 나라는 서로를 믿지 못했고, 큰 대가 없이는 자기 조각을 내놓으려 하지 않았습니다.
 
@@ -207,7 +211,7 @@
 
 ---
 
-**분량**: 내레이션 5,982자(공백 포함). 1분에 약 400자로 읽으면 15분 안팎(`추정`).
+**분량**: 내레이션 6,182자(공백 포함). 1분에 약 400자로 읽으면 15분 안팎(`추정`).
 
 ## 4. 읽기용 표기 (TTS)
 
@@ -242,15 +246,16 @@
 | 05·07 | 1843년 8월 8일 조약, 판결 10 대 4 | [국제사법재판소 판결문](https://api.icj-cij.org/sites/default/files/case-related/38/4807.pdf) · [사건 개요](https://www.icj-cij.org/case/38) | 확인 |
 | 06 | 무선국, 철조망, 경비병 | [Historiek](https://historiek.net/baarle-hertog-enclave-nassau-eerste-wereldoorlog/159669/) · [VRT](https://www.vrt.be/vrtnws/nl/2015/10/17/nederlanders_misleidduitsersgetart-1-2470204/) | 확인 |
 | 08 | 84세 주민의 현관문 | [Visit Baarle](https://m-en.visitbaarle.com/locaties/voordeurwissel-5b4da43c2a5ab0ec70d4a7b9) · [연구서](http://uniset.ca/microstates2/baarle_jigsaw.pdf)(평생 거주, 두 마을이 비용 분담) | 확인. 집 번지는 자료마다 10번·11번으로 달라 대본에서 뺌 |
-| 09 | 세금 때문에 문을 옮긴 집 | [De Facto Borders](https://www.defactoborders.org/places/baarle/crazy-border-stories)(지역 잡지 Baarlezine 인용) | 2차 자료. 잡지 원문과 연도는 `확인 필요` |
+| 09 | 현관문을 옮기려는 주민, 허가 조건 | [Telegraaf 기사 소개(2026-06-15)](https://www.headliner.nl/item/inwoners-grensdorp-kunnen-voordeur-naar-belgie-verplaatsen-ziektekosten-wegenbelasting-en-huur-zijn-telegraaf-2234075) | 확인(기사 제목과 요약 기준, 원문은 못 봄) |
 | 09 | 건축 허가 필요 | [Omroep Brabant](https://omroepbrabant.nl/nieuws/4751369/hier-bepaalt-de-voordeur-in-welk-land-je-woont-zo-zit-dat) | 확인 |
-| 10 | 주민의 세금 설명 | [iGoBart 영상](https://www.youtube.com/watch?v=nnC-ht9woq0) 6:50~7:10 주민 인터뷰 | 주민의 말. 세법 조항은 `확인 필요` |
+| 10 | 주민의 세금 설명 | [iGoBart 영상](https://www.youtube.com/watch?v=nnC-ht9woq0) 6:50~7:10 주민 인터뷰 | 주민의 말로만 인용. 개인의 세금을 현관문으로 정한다는 법 조항은 찾지 못함 |
 | 10 | 2019년 판결 | [TaxLive](https://www.taxlive.nl/nl/documenten/vn-vandaag/gemeente-mag-aanslag-rioolheffing-opleggen-voor-woning-die-deels-op-belgisch-grondgebied-ligt/) ECLI:NL:RBZWB:2019:3949 | 확인(요약 기준) |
+| 10 | 회사의 과세 기준 | [BCA](https://bcaeu.com/en/insights/border-towns-baarle-business-tax)(양국 법인세법과 2001년 조세조약 인용) | 확인(전문 업체 해설) |
 | 11 | 국경 위 은행 | [연구서 1](http://uniset.ca/microstates2/enclaves_123-136.pdf) · [연구서 2](http://uniset.ca/microstates2/baarle_jigsaw.pdf) | 확인 |
-| 11 | 경찰서, 합동 순찰 | [Visit Baarle](https://en.visitbaarle.com/nieuws/5x-enclaves-met-een-verhaal-5b5efc832a5ab0e2fb9b0c46) · [Omroep Brabant](https://www.omroepbrabant.nl/nieuws/2833866/belgische-en-nederlandse-agenten-surveilleren-samen-in-het-grensgebied-rond-baarle) | 확인. 경찰서 공동 근무가 지금도 이어지는지는 `확인 필요` |
+| 11 | 경찰서, 합동 순찰 | [Visit Baarle](https://en.visitbaarle.com/locaties/gemeentehuis-baarle-hertog-5b58919c2a5ab0c06c00bc6f) · [Omroep Brabant](https://www.omroepbrabant.nl/nieuws/2833866/belgische-en-nederlandse-agenten-surveilleren-samen-in-het-grensgebied-rond-baarle) | 확인 |
 | 11 | 공동 소방대 | [바를러헤르토흐 시](https://www.baarle-hertog.be/samenwerking-met-baarle-nassau) | 확인 |
-| 11 | 국적 | [네덜란드 국적법](https://en.wikipedia.org/wiki/Dutch_nationality_law) · [벨기에 외교부](https://canada.diplomatie.belgium.be/en/consular-services/nationality/belgian-nationality-descent) | 네덜란드는 확인. 벨기에는 부모를 통한 취득만 확인했고, 출생지 예외 규정은 `확인 필요` |
-| 12 | 판 헤르데험 신부, 교환 실패 | [Amalia van Solms](https://www.amaliavansolms.org/voortbestaan/) | 확인. 교환을 정한 퐁텐블로 조약의 연도는 `확인 필요`라 `18세기 말`로 씀 |
+| 11 | 국적 | [네덜란드 국적법](https://en.wikipedia.org/wiki/Dutch_nationality_law) · [벨기에 국적법](https://en.wikipedia.org/wiki/Belgian_nationality_law) | 확인. 벨기에는 부모가 벨기에에서 태어나 일정 기간 산 경우 등 예외가 있음 |
+| 12 | 판 헤르데험 신부, 교환 실패 | [Amalia van Solms](https://www.amaliavansolms.org/voortbestaan/) · [1785년 퐁텐블로 조약문](https://documentsdedroitinternational.fr/1785-8-novembre-traite-de-fontainebleau/) | 확인. 앞 자료는 1789년으로 적었지만 조약문 날짜인 1785년을 따름. 조약문에는 바를러 이름이 없고 브라반트 경계의 교환 협상만 나옴 |
 | 12 | 주민의 반대 | [연구서](http://uniset.ca/microstates2/baarle_jigsaw.pdf) | 확인 |
 | 08·12 | 1974년, 1995년 | [National Geographic NL](https://www.nationalgeographic.nl/geschiedenis-archeologie/a70198587/baarle-hertog-nassau-unieke-grens) · [Grenspalen](https://www.grenspalen.nl/archief/baarle-nassau-in-english.html) | 확인 |
 | 13 | 반만 연 옷 가게 | [VRT 2020-03-25](https://www.vrt.be/vrtnws/nl/2020/03/25/zeeman-die-gesplitst-wordt-door-grens-voor-1-3-open/) · [Omroep Brabant](https://www.omroepbrabant.nl/nieuws/3177572/belgische-grens-dwars-door-zeeman-in-baarle-nassau-ik-kon-geen-herenshirts-meer-kopen) | 확인 |
@@ -258,6 +263,8 @@
 
 ## 7. 업로드 전에 할 일
 
-- [ ] 제목 확정 (피클·클로드·Aside 의견 → 무디 님)
-- [ ] 위 표의 `확인 필요` 항목 재확인, 못 찾으면 해당 문장 삭제
+- [x] 제목 확정 (무디 님, 2026-12-23)
+- [ ] 대본 확정 (무디 님)
+- [ ] 썸네일 새로 만들기 (`한 집에서` 흰색 / `두 나라에 세금 내는 마을` 노란색)
+- [x] `확인 필요` 문장 재확인. 근거가 약했던 `세금 때문에 몰래 문을 옮긴 집` 일화는 삭제
 - [ ] 음성을 만든 뒤 실제 길이 측정
