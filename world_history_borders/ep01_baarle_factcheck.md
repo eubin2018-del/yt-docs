@@ -35,6 +35,7 @@
 - **주소는 현관문이 정한다 `확인`**: 현관문이 네덜란드 땅에 있으면 네덜란드 주소를 받고, 감정평가도 그 나라 방식을 따른다. [NRVT](https://www.nrvt.nl/over-nrvt/nieuws/een-huis-in-twee-landen-hoe-taxeer-je-een-grenswoning) · [Omroep Brabant](https://omroepbrabant.nl/nieuws/4751369/hier-bepaalt-de-voordeur-in-welk-land-je-woont-zo-zit-dat)
 - **세금이 현관문만으로 갈리지 않는 실제 사례 `확인`**: 집이 두 나라에 걸친 주민에게 네덜란드 바를러나사우가 하수도 요금(rioolheffing)을 매겼다. 하수관 연결은 벨기에 쪽이고 벨기에도 하수도 요금을 걷지만, 법원은 네덜란드의 부과가 정당하다고 봤다. 2019년 9월 4일 판결, ECLI:NL:RBZWB:2019:3949. [TaxLive 요약](https://www.taxlive.nl/nl/documenten/vn-vandaag/gemeente-mag-aanslag-rioolheffing-opleggen-voor-woning-die-deels-op-belgisch-grondgebied-ligt/) (판결 원문은 열리지 않아 요약으로 확인)
 - **반대되는 서술도 있다**: 집은 현관문이 있는 나라에 세금을 낸다고 여겨져서, 세금 때문에 현관문을 옮긴 주민도 있다고 쓴 책이 있다. [Enclave Stories and Case Studies](http://uniset.ca/microstates2/enclaves_123-136.pdf) 다른 연구는 국경에 걸친 부동산은 **양쪽 나라에서 부분 평가**가 필요하다고 적었다. [Jigsaw Micropartitioning](http://uniset.ca/microstates2/baarle_jigsaw.pdf)
+- **주민의 말 (같은 날 추가)**: [iGoBart 영상](https://www.youtube.com/watch?v=nnC-ht9woq0) 6:50~7:10에서 주민이 `현관문이 네덜란드에 있으면 네덜란드에 세금을 내야 한다`, 문이 양쪽에 걸친 이웃은 `둘 다 낸다`고 말한다. [Brussels Times](https://www.brusselstimes.com/59439/belgiums-lost-town-of-baarle-hertog)도 현관문 쪽을 따라 과세된다고 썼다. 그래서 대본에는 `주민은 이렇게 설명한다`로 옮기고 법 규정처럼 쓰지 않는다.
 - **`확인 필요`**: 소득세와 재산세가 현관문 위치만으로 정해지는지. 이를 정한 법 조항은 찾지 못했다. 바를러나사우의 [2021년 부동산세 조례](https://zoek.officielebekendmakingen.nl/gmb-2020-350162.pdf)에는 국경에 걸친 집에 대한 규정이 없다.
 
 **현관문을 바꾼 실화 `확인`**: 1995년 국경 측량에서 Chaamseweg 10번지의 현관문이 네덜란드 쪽으로 나왔다. 84세 주민은 현관문과 옆 창문의 자리를 맞바꿔 벨기에 주민으로 남았다. [Visit Baarle](https://www.visitbaarle.com/beleven/bezienswaardigheden/voordeurwissel-5b4da43c2a5ab0ec70d4a7b9) 이유는 세금이 아니라 **나라가 바뀌는 것**이었다.
@@ -57,7 +58,7 @@
 - 보드의 `벨기에 본토 1`은 이 시 페이지를 잘못 읽은 것으로 보인다. 마지막 1곳은 벨기에 땅이 아니라 **벨기에 본토에 둘러싸인 네덜란드 땅**이다.
 - 벨기에 땅 안의 네덜란드 땅 7곳이 어느 조각에 있는지: 시는 `가장 큰 벨기에 조각 2곳 안`이라고 적었다. 위키백과는 6곳이 가장 큰 조각(H1), 1곳이 H8 안이라고 한다. 숫자 7은 같다.
 
-**함께 확인한 연도**: 1198년 무렵 브라반트 공작과 브레다 영주의 토지 분할 → 1974년 바를러의 경계를 국경으로 인정 → 1995년 조각별 국경 최종 확정. [National Geographic NL](https://www.nationalgeographic.nl/geschiedenis-archeologie/a70198587/baarle-hertog-nassau-unieke-grens) 마스트리흐트 조약은 자료에 따라 1839년과 1843년으로 갈려 대본 전에 `확인 필요`.
+**함께 확인한 연도**: 1198년 무렵 브라반트 공작과 브레다 영주의 토지 분할 → 1974년 바를러의 경계를 국경으로 인정 → 1995년 조각별 국경 최종 확정. [National Geographic NL](https://www.nationalgeographic.nl/geschiedenis-archeologie/a70198587/baarle-hertog-nassau-unieke-grens) 국경을 정한 조약은 **1843년 8월 8일** `확인`: [국제사법재판소 판결문](https://api.icj-cij.org/sites/default/files/case-related/38/4807.pdf). 위 National Geographic 기사의 1839년은 따르지 않는다.
 
 ## 4. 한국어 롱폼 중복 현황
 
