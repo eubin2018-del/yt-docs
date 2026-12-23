@@ -12,7 +12,7 @@
 > - 개설일·채널 누적 조회수는 같은 날 오후 채널 소개(About) 페이지에서 추가 확인한 값
 > - 숫자는 확인 시점 값이라 계속 변동한다
 >
-> 공통 기준: [`RULES.md`](https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/RULES.md) 10대 규칙
+> 공통 기준: [`RULES.md`](https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/RULES.md) 11대 규칙
 
 ## 한눈에 보기
 
