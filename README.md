@@ -12,8 +12,9 @@
 
 | 경로 | 내용 |
 |---|---|
+| [`RULES.md`](https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/RULES.md) | **유튜브 채널 규칙서** (2026-12-23). 주제·제목·제작 **8대 규칙**(초압축형·희귀소재·극단숫자·한방에 그려지는 사건·진지한 긴장감·중복/팩트 선검증·AI 단독 안전·썸네일) + 제외 기준 + 체크리스트 |
 | [`joseon_life_ep01_v2.md`](https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/joseon_life_ep01_v2.md) | 조선 생활사 채널 1편 대본 v2 (수정본 · 2026-12-23). 제목: 「조선 사람들은 한겨울에 어떻게 씻었을까」 |
-| [`world_history_borders/plan.md`](https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/world_history_borders/plan.md) | 국경·지도 세계사 채널 기획 초안 (2026-12-23). 레퍼런스 `반쯤벗은세계사` 실측값 + 첫 4편 제목 + 제작 조건 |
+| [`world_history_borders/plan.md`](https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/world_history_borders/plan.md) | 국경·지도 세계사 채널 기획서 (2026-12-23). 레퍼런스 `반쯤벗은세계사` 실측값 + 확정 7편 초압축 제목 + 제작 조건 |
 
 ## raw 링크로 읽기
 
@@ -24,5 +25,6 @@ https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/<파일 경로>
 ```
 
 - README: `https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/README.md`
+- 채널 규칙서 RULES: `https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/RULES.md`
 - 조선 생활사 1편 대본 v2: `https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/joseon_life_ep01_v2.md`
 - 국경·지도 세계사 기획 초안: `https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/world_history_borders/plan.md`
