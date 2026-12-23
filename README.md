@@ -1,0 +1,28 @@
+# yt-docs — 유튜브 기획·대본 공유 저장소
+
+무디 님의 유튜브 채널 기획서와 대본을 `Aside`와 Pickle이 주고받기 위한 **공개** 저장소입니다.
+
+## 규칙
+
+- **공개 저장소입니다.** 개인정보(전화번호·주소·메일·계정·금융정보)와 API 키·토큰은 절대 올리지 않습니다.
+- 대본·그림·음성을 AI로 만들었으면 문서에 `AI 사용 여부: 예`를 표시합니다.
+- 한 문서는 한 채널·한 회차가 원칙이며, 수정본은 원본을 지우지 않고 새 버전으로 남깁니다.
+
+## 파일 목록 (2026-12-23 기준)
+
+| 경로 | 내용 |
+|---|---|
+| [`joseon_life_ep01_v2.md`](https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/joseon_life_ep01_v2.md) | 조선 생활사 채널 1편 대본 v2 (수정본 · 2026-12-23). 제목: 「조선 사람들은 한겨울에 어떻게 씻었을까」 |
+| [`world_history_borders/plan.md`](https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/world_history_borders/plan.md) | 국경·지도 세계사 채널 기획 초안 (2026-12-23). 레퍼런스 `반쯤벗은세계사` 실측값 + 첫 4편 제목 + 제작 조건 |
+
+## raw 링크로 읽기
+
+각 파일은 아래 형식의 주소로 바로 열 수 있습니다. (Aside·Pickle 양쪽 모두 이 주소로 열람)
+
+```
+https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/<파일 경로>
+```
+
+- README: `https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/README.md`
+- 조선 생활사 1편 대본 v2: `https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/joseon_life_ep01_v2.md`
+- 국경·지도 세계사 기획 초안: `https://raw.githubusercontent.com/eubin2018-del/yt-docs/main/world_history_borders/plan.md`
